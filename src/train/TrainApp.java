@@ -13,6 +13,7 @@ public class TrainApp {
         System.out.println(" UC6 - Map Bogie to Capacity (HashMap)");
         System.out.println("======================================\n");
         
+        
         bogieCapacity.put("Sleeper", 72);
         bogieCapacity.put("AC Chair", 56);
         bogieCapacity.put("First Class", 24);
